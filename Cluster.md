@@ -77,3 +77,32 @@ nodelist {
 ```shell
 corosync-quorumtool
 ```
+
+Result
+
+```
+Quorum information
+------------------
+Date:             Fri Sep 15 05:33:35 2023
+Quorum provider:  corosync_votequorum
+Nodes:            3
+Node ID:          1
+Ring ID:          1.12
+Quorate:          Yes
+
+Votequorum information
+----------------------
+Expected votes:   3
+Highest expected: 3
+Total votes:      3
+Quorum:           2  
+Flags:            Quorate 
+
+Membership information
+----------------------
+    Nodeid      Votes Name
+         1          1 node1 (local)
+         2          1 node2
+         3          1 node3
+```
+
