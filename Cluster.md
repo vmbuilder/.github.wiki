@@ -71,3 +71,9 @@ nodelist {
         }
 }
 ```
+
+## Check 
+
+```shell
+corosync-quorumtool
+```
