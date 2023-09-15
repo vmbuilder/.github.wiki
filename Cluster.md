@@ -1,7 +1,7 @@
 Install software
 
 ```shell
-apt install -y corosync pacemaker pacemaker-remote pacemaker-resource-agents pcs crm
+apt install -y corosync pacemaker pacemaker-resource-agents pcs crm
 ```
 
 Configure corosync
