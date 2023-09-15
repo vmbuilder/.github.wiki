@@ -106,3 +106,19 @@ Membership information
          3          1 node3
 ```
 
+
+# Pacemaker config
+
+Set `hacluster` user password
+
+```
+passwd hacluster
+New password: PasswdSecr3t
+Retype new password: PasswdSecr3t
+```
+
+Auth
+
+```
+pcs cluster auth
+```
